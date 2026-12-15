@@ -1,0 +1,41 @@
+{
+    "name": "libdsd",
+    "version": "1.0.0",
+    "description": "DSD decoder (DSF, DFF)",
+    "filters": [
+        "dsddec"
+    ],
+    "help": "This filter converts Direct Stream Digital audio, the 1-bit format of Super Audio CD, from DSF and DFF (DSDIFF) files to 16-bit PCM at 88.2 kHz (96 kHz for the rates of the 48 kHz family), with dsd2pcm and a second lowpass filter. DFF files compressed with DST are not supported.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/libdsd",
+    "projects": [
+        "gpac",
+        "dsd2pcm"
+    ],
+    "filter_source": {
+        "dsddec": "dec_dsd.c"
+    },
+    "extension": {
+        "dsf": "audio",
+        "dff": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "expired",
+        "note": "DSD was published with Super Audio CD in 1999 and the DSDIFF and DSF formats by 2005, more than twenty years ago; the DST lossless coding is not implemented",
+        "checked": "2026-12-15"
+    }
+}
